@@ -7,6 +7,7 @@ import imagen3 from '../Imagenes/historiaTres_.webp'
 import imagen4 from '../Imagenes/historiaCuatro_.webp'
 import imagen5 from '../Imagenes/historia-confianza.webp'
 import './Historia.css'
+import VideoSalon from './VideoSalon'
 const Historia : FC = () =>{
     useEffect(() => {
         const anterior = document.title
@@ -108,6 +109,9 @@ const Historia : FC = () =>{
                         traer nuevas tendencias para mis clientes.
                     </p>
                 </div>
+
+                {/* Sección 6: video «Un día en la pelu» */}
+                <VideoSalon />
             </div>
         </section>
     )
